@@ -64,4 +64,3 @@ El volumen conserva los datos aunque se reinicien los contenedores.
 ## Validacion ejecutada el 30/11/2026
 
 Ambos servicios saludables en Azure; imagen arm64. HTTPS devuelve salud ok y ocho registros. HTTP redirige con 301 a HTTPS. Nginx valida correctamente y certbot.timer esta activo. El certificado vence el 28/02/2027. La API devuelve Access-Control-Allow-Origin con el dominio exacto del frontend; un navegador con otro origen no obtiene permiso de lectura.
-

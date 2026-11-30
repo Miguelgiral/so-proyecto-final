@@ -23,7 +23,7 @@ por HTTPS; EC2 sirve los archivos del frontend.
 | Imagen propia para x64 y ARM64 | Construida en el PC y publicada |
 | Compose, datos y CORS | Probados en el PC; 8 registros originales |
 | Azure: VM, Docker y API HTTPS | Desplegado y comprobado; 8 registros por HTTPS |
-| Integracion desde el navegador | Pendiente |
+| Integracion desde el navegador | Comprobada: 8 filas y GET a la API con 200 OK |
 | Capturas e informe PDF | Pendientes de completar |
 
 ## Guias por etapa
@@ -62,4 +62,3 @@ la VM. Construir imagenes solo en el PC; descargarlas de Docker Hub en Azure.
 
 No subir claves SSH ni `.env` reales. Mantener las URL hasta la sustentacion.
 Despues de recibir la nota, terminar EC2 y eliminar el grupo de recursos Azure.
-
