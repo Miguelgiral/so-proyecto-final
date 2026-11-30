@@ -63,5 +63,6 @@ La primera construcción falló por un timeout de descarga en PyPI.
 Se aumentó el timeout de pip a 120 segundos y se configuraron cinco reintentos;
 la siguiente construcción completó ambas arquitecturas.
 
-La configuración HTTPS de la API y su despliegue en Azure siguen pendientes.
+La configuración HTTPS y la prueba real en Azure se documentan en [Despliegue de la API](despliegue-api.md).
+
 

@@ -11,7 +11,7 @@ por HTTPS; EC2 sirve los archivos del frontend.
 | Recurso | Direccion |
 |---|---|
 | Frontend AWS | https://luismi.scaleautomatization.tech |
-| API Azure (despliegue pendiente) | https://api-luismi.scaleautomatization.tech |
+| API Azure | https://api-luismi.scaleautomatization.tech |
 | Imagen, etiqueta 1.0 | https://hub.docker.com/r/miguelgiral26/so-backend/tags |
 | Codigo original del docente | https://github.com/cristiandGutierrezb/operative-system-final-project-202603 |
 
@@ -22,7 +22,7 @@ por HTTPS; EC2 sirve los archivos del frontend.
 | AWS: Ubuntu 24.04, t3.micro, Nginx y HTTPS | Desplegado y comprobado |
 | Imagen propia para x64 y ARM64 | Construida en el PC y publicada |
 | Compose, datos y CORS | Probados en el PC; 8 registros originales |
-| Azure: VM, Docker y API HTTPS | Pendiente; IP reservada 20.116.208.71 |
+| Azure: VM, Docker y API HTTPS | Desplegado y comprobado; 8 registros por HTTPS |
 | Integracion desde el navegador | Pendiente |
 | Capturas e informe PDF | Pendientes de completar |
 
@@ -30,15 +30,17 @@ por HTTPS; EC2 sirve los archivos del frontend.
 
 1. [Parte 1: AWS y Nginx](docs/parte-1-aws.md).
 2. [Parte 2: construir y probar Docker en el PC](docs/parte-2-docker.md).
-3. [Evidencias y entrega](docs/entrega.md).
-4. [Instrucciones originales del codigo base](docs/codigo-base.md).
+3. [Infraestructura de Azure](docs/azure-infraestructura.md).
+4. [Despliegue de la API y HTTPS](docs/despliegue-api.md).
+5. [Evidencias y entrega](docs/entrega.md).
+6. [Instrucciones originales del codigo base](docs/codigo-base.md).
 
 ## Estructura
 
 - `frontend/`: HTML original y URL de la API en config.js.
 - `backend/`: API original, dependencias, Dockerfile y .dockerignore.
 - `db/init.sql`: esquema y datos originales.
-- `nginx/`: sitio inicial y configuracion HTTPS de AWS.
+- `nginx/`: sitios HTTP iniciales y configuraciones HTTPS de AWS y Azure.
 - `docs/`: guias y requisitos de entrega.
 - `compose.yaml`: backend de Docker Hub y PostgreSQL con volumen.
 - `.env.example`: variables de ejemplo, sin credenciales reales.
@@ -60,3 +62,4 @@ la VM. Construir imagenes solo en el PC; descargarlas de Docker Hub en Azure.
 
 No subir claves SSH ni `.env` reales. Mantener las URL hasta la sustentacion.
 Despues de recibir la nota, terminar EC2 y eliminar el grupo de recursos Azure.
+
