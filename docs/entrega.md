@@ -37,3 +37,15 @@ contrasenas y contenido del .env.
 - Crear y comprobar Zero spend budget en AWS Billing / Budgets.
 - Usar maquinas pequenas. Construir imagenes en el PC, no en las VM.
 - Limpiar los recursos despues de recibir la nota.
+
+### Comprobacion del 30/11/2026
+
+Se creo en AWS Budgets el presupuesto `proyecto-so-gasto-cero` con la
+plantilla de gasto cero, para todos los servicios. AWS confirmo la creacion
+y mostro el estado `En buen estado`. El correo personal autorizado recibe
+la notificacion cuando los gastos superen USD 0.01. Esta alerta informa;
+no apaga automaticamente los recursos ni impone un limite de gasto.
+
+En la revision, AWS mostro USD 119.97 en creditos y Azure Education USD 100
+disponibles, con vencimiento el 30/11/2027. Los saldos pueden actualizarse
+con retraso. Guardar la captura adicional `09-presupuesto-aws`.
